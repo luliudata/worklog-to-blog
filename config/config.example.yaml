@@ -1,0 +1,56 @@
+# worklog-to-blog config
+# On first run this file is copied to ~/.worklog-to-blog/config.yaml.
+# Edit that copy — this one is the seed / example.
+
+author:
+  name: "Lu Liu"
+  voice: "practical, personal, reflective, non-hypey"
+  perspective: "MLOps engineer building AI tools while working and parenting"
+
+audience:
+  primary: "MLOps engineers and AI platform builders"
+  secondary: "data scientists moving into AI engineering"
+
+industry:
+  default: "engineering"
+
+outputs:
+  reflection_report: true
+  blog_ideas: true
+  jekyll_blog: true
+  linkedin: true
+  rednote: true
+  x_thread: false
+
+jekyll:
+  output_dir: "_posts"
+  default_layout: "post"
+  default_categories:
+    - AI
+    - MLOps
+
+redaction:
+  remove_company_names: true
+  remove_colleague_names: true
+  remove_client_names: true
+  remove_internal_project_names: true
+  remove_private_urls: true
+  remove_account_ids: true
+  generalise_architecture_details: true
+
+style:
+  tone: "clear, honest, useful"
+  avoid:
+    - "AI hype"
+    - "corporate marketing language"
+    - "fake certainty"
+    - "confidential details"
+  prefer:
+    - "concrete examples"
+    - "lessons learned"
+    - "trade-offs"
+    - "what worked and what did not"
+
+language:
+  primary: "en"
+  bilingual_rednote: true    # if true, Rednote output includes both English and Chinese
